@@ -1,6 +1,6 @@
 # testrepo1
 
-A playground for [athame](../athame), the tool that keeps a function's natural-language
+A playground for [athame](https://github.com/Linyxus/athame), the tool that keeps a function's natural-language
 specification and its implementation in sync. This is the sort of repository athame is pointed at:
 a small Scala.js project whose functions carry their specs as prose, left on purpose in every state
 a sync engine has to cope with — agreeing, unwritten, undescribed, and disagreeing.
